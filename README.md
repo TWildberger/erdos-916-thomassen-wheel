@@ -1,5 +1,7 @@
 # Erdős Problem #916: Thomassen's Special $K_4$-Subdivision Theorem
 
+[![Palomar Registry](https://img.shields.io/badge/Palomar_Registry-PALOMAR--2026--12--20--000034-blue)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000034&version=1)
+
 Unconditional **Lean 4.36.0** stock-Mathlib formalization of **Erdős Problem #916** (Carsten Thomassen, *"A minimal condition implying a special $K_4$-subdivision in a graph"*, *Archiv der Mathematik* 25 (1974), 210–215), matching `FormalConjectures/ErdosProblems/916.lean` in `google-deepmind/formal-conjectures` token-for-token on `namespace Erdos916` and `theorem erdos_916`.
 
 - **Author:** Tyler Wildberger
